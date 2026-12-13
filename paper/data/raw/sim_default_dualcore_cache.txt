@@ -1,0 +1,12 @@
+Illegal-instruction trap (warm): reserved Xcrcind encoding 961 cycles, decode-time illegal 449 cycles, difference 512 cycles
+Self-test: 504 checks, 0 errors
+BENCH crc32 bitwise 193154
+BENCH crc32 table 36172
+BENCH crc32 slice4 35583
+BENCH crc32 zbc 25442
+BENCH crc32 xcrcind 4806
+BENCH modbus bitwise 172416
+BENCH modbus table 35369
+BENCH modbus zbc 26148
+BENCH modbus xcrcind 4878
+XCRCIND NEORV32 TEST: PASS (513 checks, 0 errors)

@@ -1,0 +1,5 @@
+variant,label,lut4,ff,ebr,dsp,fmax_s1,fmax_s2,fmax_s3
+nocfu,No extension,3892,1853,14,4,74.84,76.59,83.18
+zbc,"Zbc (NEORV32, iterative)",4117,2023,14,4,72.19,75.22,78.91
+stock,NEORV32 example CFU,4261,2145,14,4,76.49,77.24,79.26
+xcrcind,Xcrcind CFU,4410,1920,14,4,82.76,83.31,82.54

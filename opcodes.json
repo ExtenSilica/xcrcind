@@ -1,0 +1,59 @@
+{
+  "instructions": [
+    {
+      "format": "R",
+      "funct3": "0b000",
+      "funct7": "0b0000000",
+      "mnemonic": "crc16m.b",
+      "opcode": "custom-0",
+      "operands": ["rd", "rs1", "rs2"],
+      "summary": "rd = CRC-16/MODBUS state rs1[15:0] updated with byte rs2[7:0]; rd[31:16] = 0."
+    },
+    {
+      "format": "R",
+      "funct3": "0b001",
+      "funct7": "0b0000000",
+      "mnemonic": "crc16m.h",
+      "opcode": "custom-0",
+      "operands": ["rd", "rs1", "rs2"],
+      "summary": "rd = CRC-16/MODBUS state rs1[15:0] updated with bytes rs2[7:0], rs2[15:8] (in that order); rd[31:16] = 0."
+    },
+    {
+      "format": "R",
+      "funct3": "0b010",
+      "funct7": "0b0000000",
+      "mnemonic": "crc16m.w",
+      "opcode": "custom-0",
+      "operands": ["rd", "rs1", "rs2"],
+      "summary": "rd = CRC-16/MODBUS state rs1[15:0] updated with the 4 bytes of rs2, least significant byte first; rd[31:16] = 0."
+    },
+    {
+      "format": "R",
+      "funct3": "0b100",
+      "funct7": "0b0000000",
+      "mnemonic": "crc32.b",
+      "opcode": "custom-0",
+      "operands": ["rd", "rs1", "rs2"],
+      "summary": "rd = CRC-32 (IEEE 802.3, reflected 0xEDB88320) state rs1 updated with byte rs2[7:0]."
+    },
+    {
+      "format": "R",
+      "funct3": "0b101",
+      "funct7": "0b0000000",
+      "mnemonic": "crc32.h",
+      "opcode": "custom-0",
+      "operands": ["rd", "rs1", "rs2"],
+      "summary": "rd = CRC-32 state rs1 updated with bytes rs2[7:0], rs2[15:8] (in that order)."
+    },
+    {
+      "format": "R",
+      "funct3": "0b110",
+      "funct7": "0b0000000",
+      "mnemonic": "crc32.w",
+      "opcode": "custom-0",
+      "operands": ["rd", "rs1", "rs2"],
+      "summary": "rd = CRC-32 state rs1 updated with the 4 bytes of rs2, least significant byte first."
+    }
+  ],
+  "schemaVersion": 1
+}

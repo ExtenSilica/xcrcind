@@ -1,0 +1,57 @@
+{
+  "name": "xcrcind",
+  "version": "0.1.0",
+  "description": "CRC-16/MODBUS and CRC-32 instructions (1/2/4 bytes per instruction) for industrial protocols, with a NEORV32 VHDL implementation",
+  "author": "ExtenSilica",
+  "isa": "RV32I",
+  "entry": "sh sim/run.sh",
+  "testEntry": "sh tests/run.sh",
+  "execution": {
+    "entry": "sh sim/run.sh",
+    "env": {},
+    "testEntry": "sh tests/run.sh"
+  },
+  "dependencies": {
+    "tools": []
+  },
+  "resolution": {
+    "mode": "host-dependent"
+  },
+  "toolchain": {
+    "external": true,
+    "root": "toolchain",
+    "triple": "riscv64-unknown-elf",
+    "version": "13.2.0"
+  },
+  "targets": {
+    "neorv32": {
+      "rtl": "rtl/neorv32_cpu_alu_cfu.vhd",
+      "isa": "rv32i",
+      "status": "working",
+      "notes": "Drop-in NEORV32 CFU (tested with NEORV32 v1.13.7.6); see examples/neorv32"
+    }
+  },
+  "keywords": [
+    "risc-v",
+    "extension",
+    "crc",
+    "crc32",
+    "modbus",
+    "industrial",
+    "neorv32",
+    "vhdl",
+    "fpga",
+    "xcrcind"
+  ],
+  "license": "Apache-2.0",
+  "repository": "https://github.com/ExtenSilica/xcrcind",
+  "homepage": null,
+  "standardStatus": "custom",
+  "authority": "ExtenSilica",
+  "payloadHash": "",
+  "checksums": {
+    "payload": "sha256:f2afc85b56a1d52ad68447385c190741f43984f391de7f90f44f456be7510b2c",
+    "archive": ""
+  },
+  "payloadSize": 9001
+}

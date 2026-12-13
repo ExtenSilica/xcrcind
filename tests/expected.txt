@@ -1,0 +1,5 @@
+Xcrcind demo
+Modbus RTU frame: 01 03 00 00 00 0A C5 CD
+Modbus frame check (CRC over frame + CRC = 0): ok
+CRC-16/MODBUS("123456789") = 0x4B37
+CRC-32("123456789")        = 0xCBF43926

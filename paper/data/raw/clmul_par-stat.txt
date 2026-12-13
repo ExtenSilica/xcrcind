@@ -1,0 +1,19 @@
+
+3. Printing statistics.
+
+=== clmul_par ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      734 wires
+     1823 wire bits
+      734 public wires
+     1823 public wire bits
+        5 ports
+       99 port bits
+     1219 cells
+       36   L6MUX21
+      908   LUT4
+      177   PFUMX
+       98   TRELLIS_FF
+

@@ -1,0 +1,14 @@
+# Files / folders excluded from .xsil packing.
+.git/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+sim/bin/
+rtl/tb/build/
+**/*.o
+**/*.elf
+**/*.cf
+examples/neorv32/build/
+examples/neorv32/*.bin
+examples/neorv32/neorv32_imem_image.vhd

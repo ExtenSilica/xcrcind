@@ -1,0 +1,19 @@
+
+3. Printing statistics.
+
+=== neorv32_cpu_alu_cfu ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      647 wires
+     1637 wire bits
+      647 public wires
+     1637 public wire bits
+        8 ports
+      132 port bits
+      801 cells
+       69   L6MUX21
+      540   LUT4
+      159   PFUMX
+       33   TRELLIS_FF
+

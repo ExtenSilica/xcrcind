@@ -1,0 +1,10 @@
+crc,method,cycles,cycles_per_byte
+crc32,bitwise,193154,188.627
+crc32,table,36172,35.324
+crc32,slice4,35583,34.749
+crc32,zbc,25442,24.846
+crc32,xcrcind,4806,4.693
+modbus,bitwise,172416,168.375
+modbus,table,35369,34.54
+modbus,zbc,26148,25.535
+modbus,xcrcind,4878,4.764

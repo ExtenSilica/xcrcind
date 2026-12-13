@@ -1,0 +1,24 @@
+
+3. Printing statistics.
+
+=== soc_wrapper ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     6722 wires
+    14622 wire bits
+     6722 public wires
+    14622 public wire bits
+       12 ports
+       42 port bits
+     7481 cells
+       50   $scopeinfo
+      417   CCU2C
+       14   DP16KD
+       92   L6MUX21
+     4117   LUT4
+        4   MULT18X18D
+      706   PFUMX
+       58   TRELLIS_DPR16X4
+     2023   TRELLIS_FF
+

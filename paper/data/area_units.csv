@@ -1,0 +1,3 @@
+unit,label,lut4,ff,fmax
+xcrcind_cfu_alone,Xcrcind CFU,540,33,107.35
+clmul_par,Single-cycle 32x32 clmul,908,98,146.84

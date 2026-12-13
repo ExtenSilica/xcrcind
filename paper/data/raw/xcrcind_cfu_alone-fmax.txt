@@ -1,0 +1,1 @@
+Info: Max frequency for clock '$glbnet$clk$TRELLIS_IO_IN': 107.35 MHz (PASS at 100.00 MHz)
