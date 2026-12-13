@@ -1,0 +1,12 @@
+{
+  "title": "Xcrcind: Table-Free CRC-16/MODBUS and CRC-32 Instructions for RISC-V Field Devices",
+  "license": "apache-2.0",
+  "upload_type": "software",
+  "version": "0.1.0",
+  "creators": [
+    {
+      "name": "Pedroni, Felipe Thomaz",
+      "affiliation": "ExtenSilica"
+    }
+  ]
+}
