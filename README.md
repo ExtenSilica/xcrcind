@@ -4,6 +4,8 @@ Six RISC-V instructions that update a **CRC-16/MODBUS** or **CRC-32** (Ethernet,
 
 **ISA:** RV32I or later · **Standard status:** custom · **Opcode:** CUSTOM-0, `funct7 = 0` · **License:** Apache-2.0
 
+**DOI:** [10.5281/zenodo.25167797](https://doi.org/10.5281/zenodo.25167797) · **Paper:** [10.5281/zenodo.25169518](https://doi.org/10.5281/zenodo.25169518)
+
 | Mnemonic | funct3 | Operation |
 | --- | --- | --- |
 | `crc16m.b` / `.h` / `.w` | 000 / 001 / 010 | CRC-16/MODBUS state `rs1[15:0]` + 1 / 2 / 4 bytes of `rs2` |
