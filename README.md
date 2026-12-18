@@ -4,7 +4,7 @@ Six RISC-V instructions that update a **CRC-16/MODBUS** or **CRC-32** (Ethernet,
 
 **ISA:** RV32I or later · **Standard status:** custom · **Opcode:** CUSTOM-0, `funct7 = 0` · **License:** Apache-2.0
 
-**DOI:** [10.5281/zenodo.25167797](https://doi.org/10.5281/zenodo.25167797) · **Paper:** [10.5281/zenodo.25169518](https://doi.org/10.5281/zenodo.25169518)
+**DOI:** [10.5281/zenodo.25167797](https://doi.org/10.5281/zenodo.25167797) · **Paper:** [10.5281/zenodo.25400379](https://doi.org/10.5281/zenodo.25400379)
 
 | Mnemonic | funct3 | Operation |
 | --- | --- | --- |
@@ -12,6 +12,12 @@ Six RISC-V instructions that update a **CRC-16/MODBUS** or **CRC-32** (Ethernet,
 | `crc32.b` / `.h` / `.w` | 100 / 101 / 110 | CRC-32 state `rs1` + 1 / 2 / 4 bytes of `rs2` |
 
 Full definition: [`docs/spec.md`](docs/spec.md). Resumo em português: [`docs/LEIAME.md`](docs/LEIAME.md).
+
+## Results
+
+**5.6× faster** in time (ExtenSilica server, NEORV32 v1.13.8.2, ECP5 LFE5U-45F, five place-and-route seeds). CRC-32 and CRC-16/MODBUS over 1024 bytes take 59,012 cycles with the best software on this core (slicing-by-4 and a byte table) and 10,425 cycles with the extension, both with an empty call of 34 cycles: 724.634 µs against 130.099 µs.
+
+Inside the same SoC, Xcrcind adds **542 LUT4 and 67 flip-flops**, no block RAM or multiplier. Median Fmax goes from 81.39 to 79.87 MHz, inside the spread between seeds.
 
 ## What is in the package
 
@@ -47,8 +53,6 @@ Without the CLI: `sh sim/run.sh` and `sh tests/run.sh`.
 3. Include `sw/xcrcind.h` in your firmware and call `xcrc_modbus()` / `xcrc32()`.
 
 Reserved encodings raise the illegal-instruction exception only after the NEORV32 CFU timeout (about 512 cycles), not at decode; see `docs/spec.md` 6.1.
-
-Inside a complete NEORV32 SoC on a Lattice ECP5, Xcrcind adds 518 LUT4 and 67 flip-flops, no block RAM or DSP; across three place-and-route seeds it never became the critical path (details in `docs/synthesis.md`).
 
 ## Status
 
