@@ -1,3 +1,7 @@
+> Medições históricas do SoC anterior; os números atuais estão no README e na página da extensão.
+>
+> Historical measurements of the previous SoC; the current numbers are in the README and on the extension page.
+
 # Xcrcind vs. Zbc and software CRCs on the NEORV32
 
 On the same NEORV32, Xcrcind computes CRC-32 and CRC-16/MODBUS about **5× faster than the ratified Zbc extension** (carry-less multiply) and 4.5 to 7× faster than the best software, for 518 LUT4. NEORV32's own Zbc is smaller (225 LUT4) because its multiplier is iterative; a reference fully combinational single-cycle carry-less multiplier alone takes 908 LUT4.

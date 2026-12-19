@@ -1,3 +1,7 @@
+> Medições históricas do SoC anterior; os números atuais estão no README e na página da extensão.
+>
+> Historical measurements of the previous SoC; the current numbers are in the README and on the extension page.
+
 # Xcrcind — CRC instructions for industrial protocols
 
 **Version:** 0.1.0 · **Status:** custom (non-standard) extension · **Base ISA:** RV32I or later · **License:** Apache-2.0

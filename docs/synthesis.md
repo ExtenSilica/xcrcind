@@ -1,3 +1,7 @@
+> Medições históricas do SoC anterior; os números atuais estão no README e na página da extensão.
+>
+> Historical measurements of the previous SoC; the current numbers are in the README and on the extension page.
+
 # Xcrcind inside the full NEORV32 on a Lattice ECP5
 
 Adding Xcrcind to a complete NEORV32 SoC costs 518 LUT4 (+13 %) and 67 flip-flops (+4 %), and uses no block RAM or DSP. Across three place-and-route seeds it never became the critical path, which stays in the CPU's multiplier.

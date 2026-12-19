@@ -1,3 +1,5 @@
+> Medições históricas do SoC anterior; os números atuais estão no README e na página da extensão.
+
 # Xcrcind — resumo em português
 
 Extensão RISC-V customizada com seis instruções de CRC para protocolos industriais: **CRC-16/MODBUS** (Modbus RTU) e **CRC-32** (Ethernet, zlib, PNG, verificação de firmware). Cada instrução processa 1, 2 ou 4 bytes de uma vez e leva 1 ciclo na implementação de referência.

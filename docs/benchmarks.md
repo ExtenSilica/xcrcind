@@ -1,3 +1,7 @@
+> Medições históricas do SoC anterior; os números atuais estão no README e na página da extensão.
+>
+> Historical measurements of the previous SoC; the current numbers are in the README and on the extension page.
+
 # Xcrcind benchmarks on the NEORV32
 
 Xcrcind computes a CRC over 1 KB in under 5 cycles per byte: 7.2× faster than a lookup table, 5× faster than the ratified Zbc extension, and with no table in memory.
