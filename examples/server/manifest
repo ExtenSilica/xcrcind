@@ -1,0 +1,14 @@
+n_out=6
+# One rule for the five extensions: word loads, the fastest software we know for
+# the same output, and each side on its best core. Of the 16 cores without the
+# 16 MHz path (Zbb with the fast shifter), this one wins or ties within 1.1%.
+# xs_user.c: CRC-32 by slicing-by-4 (4 KB of tables), CRC-16 by word folding.
+# xs_second.c: both CRCs by folding, no tables.
+ref.march=rv32imc_zicsr_zifencei
+ref.xcfu=true
+ref.zbb=false
+ref.fast_shift=true
+acc.march=rv32imc_zicsr_zifencei
+acc.xcfu=true
+acc.zbb=false
+acc.fast_shift=true

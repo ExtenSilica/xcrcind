@@ -15,7 +15,12 @@ Full definition: [`docs/spec.md`](docs/spec.md). Resumo em português: [`docs/LE
 
 ## Results
 
-**5.6× faster** in time (ExtenSilica server, NEORV32 v1.13.8.2, ECP5 LFE5U-45F, five place-and-route seeds). CRC-32 and CRC-16/MODBUS over 1024 bytes take 59,012 cycles with the best software on this core (slicing-by-4 and a byte table) and 10,425 cycles with the extension, both with an empty call of 34 cycles: 724.634 µs against 130.099 µs.
+CRC-32 and CRC-16/MODBUS over 1024 bytes take 5,781 cycles and 71.954 µs with the extension (ExtenSilica server, NEORV32 v1.13.8.2, ECP5 LFE5U-45F, five place-and-route seeds).
+
+- **4.2× faster** in time than the fastest software we know, which has **4 KB of tables** (slicing-by-4 for CRC-32; CRC-16 folded a word at a time): 24,544 cycles, 301.143 µs.
+- **4.9× faster** than the fastest software without tables, which folds both CRCs: 28,630 cycles, 351.345 µs.
+
+Cycles include an empty call of 34. Both sides are in [`examples/server/`](examples/server/). Earlier versions of this page showed 5.6×. That comparison used software that was not the fastest one we know; the erratum is on the [extension page](https://extensilica.com/package/xcrcind).
 
 Inside the same SoC, Xcrcind adds **542 LUT4 and 67 flip-flops**, no block RAM or multiplier. Median Fmax goes from 81.39 to 79.87 MHz, inside the spread between seeds.
 
